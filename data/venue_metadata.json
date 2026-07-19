@@ -1,0 +1,162 @@
+{
+  "NeurIPS": {
+    "founded_year": 1987,
+    "host_country": "USA",
+    "acceptance_rate_pct": 26.1,
+    "track_focus": "Core ML",
+    "is_open_access": true,
+    "proceedings_id": "neurips"
+  },
+  "ICML": {
+    "founded_year": 1980,
+    "host_country": "USA",
+    "acceptance_rate_pct": 27.5,
+    "track_focus": "Core ML",
+    "is_open_access": true,
+    "proceedings_id": "icml"
+  },
+  "ICLR": {
+    "founded_year": 2013,
+    "host_country": "Various",
+    "acceptance_rate_pct": 31.8,
+    "track_focus": "Core ML",
+    "is_open_access": true,
+    "proceedings_id": "iclr"
+  },
+  "CVPR": {
+    "founded_year": 1983,
+    "host_country": "USA",
+    "acceptance_rate_pct": 25.8,
+    "track_focus": "Computer Vision",
+    "is_open_access": true,
+    "proceedings_id": "cvpr"
+  },
+  "ECCV": {
+    "founded_year": 1990,
+    "host_country": "Europe",
+    "acceptance_rate_pct": 28.4,
+    "track_focus": "Computer Vision",
+    "is_open_access": true,
+    "proceedings_id": "eccv"
+  },
+  "ICCV": {
+    "founded_year": 1987,
+    "host_country": "Various",
+    "acceptance_rate_pct": 26.2,
+    "track_focus": "Computer Vision",
+    "is_open_access": true,
+    "proceedings_id": "iccv"
+  },
+  "ACL": {
+    "founded_year": 1962,
+    "host_country": "Various",
+    "acceptance_rate_pct": 23.5,
+    "track_focus": "NLP",
+    "is_open_access": true,
+    "proceedings_id": "acl"
+  },
+  "EMNLP": {
+    "founded_year": 1996,
+    "host_country": "Various",
+    "acceptance_rate_pct": 25.0,
+    "track_focus": "NLP",
+    "is_open_access": true,
+    "proceedings_id": "emnlp"
+  },
+  "NAACL": {
+    "founded_year": 2000,
+    "host_country": "USA",
+    "acceptance_rate_pct": 26.2,
+    "track_focus": "NLP",
+    "is_open_access": true,
+    "proceedings_id": "naacl"
+  },
+  "AAAI": {
+    "founded_year": 1980,
+    "host_country": "USA",
+    "acceptance_rate_pct": 21.3,
+    "track_focus": "Core ML",
+    "is_open_access": false,
+    "proceedings_id": "aaai"
+  },
+  "IJCAI": {
+    "founded_year": 1969,
+    "host_country": "Various",
+    "acceptance_rate_pct": 14.6,
+    "track_focus": "Core ML",
+    "is_open_access": false,
+    "proceedings_id": "ijcai"
+  },
+  "KDD": {
+    "founded_year": 1995,
+    "host_country": "USA",
+    "acceptance_rate_pct": 19.8,
+    "track_focus": "Data Mining",
+    "is_open_access": false,
+    "proceedings_id": "kdd"
+  },
+  "SIGIR": {
+    "founded_year": 1978,
+    "host_country": "Various",
+    "acceptance_rate_pct": 20.7,
+    "track_focus": "Information Retrieval",
+    "is_open_access": false,
+    "proceedings_id": "sigir"
+  },
+  "WWW": {
+    "founded_year": 1994,
+    "host_country": "Various",
+    "acceptance_rate_pct": 17.7,
+    "track_focus": "Information Retrieval",
+    "is_open_access": false,
+    "proceedings_id": "www"
+  },
+  "AISTATS": {
+    "founded_year": 1985,
+    "host_country": "Various",
+    "acceptance_rate_pct": 31.0,
+    "track_focus": "Theory",
+    "is_open_access": true,
+    "proceedings_id": "aistats"
+  },
+  "UAI": {
+    "founded_year": 1985,
+    "host_country": "Various",
+    "acceptance_rate_pct": 30.8,
+    "track_focus": "Theory",
+    "is_open_access": true,
+    "proceedings_id": "uai"
+  },
+  "COLT": {
+    "founded_year": 1988,
+    "host_country": "Various",
+    "acceptance_rate_pct": 33.0,
+    "track_focus": "Theory",
+    "is_open_access": true,
+    "proceedings_id": "colt"
+  },
+  "TMLR": {
+    "founded_year": 2022,
+    "host_country": "Online",
+    "acceptance_rate_pct": 41.0,
+    "track_focus": "Core ML",
+    "is_open_access": true,
+    "proceedings_id": "tmlr"
+  },
+  "JMLR": {
+    "founded_year": 2000,
+    "host_country": "Online",
+    "acceptance_rate_pct": 15.0,
+    "track_focus": "Core ML",
+    "is_open_access": true,
+    "proceedings_id": "jmlr"
+  },
+  "RecSys": {
+    "founded_year": 2007,
+    "host_country": "Various",
+    "acceptance_rate_pct": 18.5,
+    "track_focus": "Information Retrieval",
+    "is_open_access": false,
+    "proceedings_id": "recsys"
+  }
+}
